@@ -18,7 +18,7 @@ Open Your browser put inside browser http://localhost/srms
 
 *********************Details of student**********************
 
-Student name-- Anuj Kumar�
+Student name-- Anuj Kumar
 Roll id--10861
 Student Class: Fourth(C)
 
@@ -27,6 +27,3 @@ Student Class: Fourth(C)
 Open Your browser put inside browser http://localhost/srms
 Username : admin
 Password : Test@123
-
-
-For More Details --- https://phpgurukul.com/student-result-management-system/
